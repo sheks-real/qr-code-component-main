@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: hsl(212, 45%, 89%);
+  font-family: "outfit";
+  color: hsl(216, 15%, 48%);
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background-color: white;
+  max-width: 350px;
+  width: 90%;
+
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 50px;
+}
+.container img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.container h1 {
+  font-size: 1.5rem;
+  color: hsl(218, 44%, 22%);
+  margin-bottom: 10px;
+  text-align: center;
+}
+.container p {
+  text-align: center;
+}
